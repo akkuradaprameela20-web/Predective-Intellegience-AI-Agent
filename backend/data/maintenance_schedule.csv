@@ -1,0 +1,6 @@
+asset_id,risk_score,priority,spare_part,technician,schedule_status
+COMP-01,67.43,MEDIUM,Temperature Sensor,TECH-01,PROPOSED - Human approval required
+CONV-01,65.0,MEDIUM,Motor Belt,TECH-02,PROPOSED - Human approval required
+CNC-01,50.45,MEDIUM,CNC Bearing,TECH-04,PROPOSED - Human approval required
+PUMP-01,46.06,MEDIUM,Pump Seal,NOT ASSIGNED,BLOCKED - Insufficient spare parts
+CNC-02,41.1,MEDIUM,Motor Belt,NOT ASSIGNED,BLOCKED - Insufficient spare parts

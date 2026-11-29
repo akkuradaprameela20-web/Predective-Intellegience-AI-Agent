@@ -1,0 +1,6 @@
+asset_id,risk_level,risk_score,recommendation,recommended_action
+CNC-01,MEDIUM,50.45,Monitor equipment and review proposed maintenance schedule.,MONITOR
+CNC-02,MEDIUM,41.1,Maintenance blocked. Check spare parts and technician availability.,RESOURCE CHECK
+COMP-01,MEDIUM,67.43,Monitor equipment and review proposed maintenance schedule.,MONITOR
+CONV-01,MEDIUM,65.0,Monitor equipment and review proposed maintenance schedule.,MONITOR
+PUMP-01,MEDIUM,46.06,Maintenance blocked. Check spare parts and technician availability.,RESOURCE CHECK
