@@ -1,0 +1,6 @@
+asset_id,risk_score,risk_level,anomaly_count
+CNC-01,50.45,MEDIUM,16
+CNC-02,41.1,MEDIUM,8
+COMP-01,67.43,MEDIUM,30
+CONV-01,65.0,MEDIUM,29
+PUMP-01,46.06,MEDIUM,14
