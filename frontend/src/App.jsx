@@ -15,7 +15,7 @@ import {
 } from "recharts";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://predective-intellegience-ai-agent-1.onrender.com";
 
 function App() {
   const [dashboard, setDashboard] = useState(null);
